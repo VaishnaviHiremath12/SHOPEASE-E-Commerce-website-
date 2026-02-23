@@ -1,0 +1,10 @@
+BACKEND
+
+cd Backend
+venv/Scripts/activate
+uvicorn main:app --reload
+
+FRONTEND
+
+cd frontend
+npm run dev
