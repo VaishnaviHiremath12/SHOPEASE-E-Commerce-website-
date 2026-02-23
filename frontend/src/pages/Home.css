@@ -1,0 +1,15 @@
+import ProductList from "../components/ProductList";
+
+function Home({ category, search, products, wishlist, toggleWishlist }) {
+  return (
+    <ProductList
+      category={category}
+      search={search}
+      products={products}
+      wishlist={wishlist}
+      toggleWishlist={toggleWishlist}
+    />
+  );
+}
+
+export default Home;
